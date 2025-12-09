@@ -1,0 +1,48 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Model files
+*.gguf
+*.bin
+*.safetensors
+*.pth
+*.pt
+
+# Data
+data/chroma_db/*
+!data/chroma_db/.gitkeep
+models/*
+!models/.gitkeep
+documents/*
+!documents/.gitkeep
+!documents/README.md
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+temp/
+tmp/
+*.tmp

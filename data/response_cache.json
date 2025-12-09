@@ -1,0 +1,127 @@
+{
+  "471cc72fe9d65fb3c3969e7cb91a87ec": {
+    "original_query": "comment ouvrir compte ?",
+    "normalized_query": "comment ouvrir compte ",
+    "response": "Pour ouvrir un compte bancaire, vous devez présenter une carte d'identité ou passeport valide, fournir un justificatif de domicile et apporter deux photos d'identité. Le dépôt minimum varie selon le type de compte (5000 FCFA pour épargne, 25000 FCFA pour courant, 2000 FCFA pour compte jeune).",
+    "sources": [
+      {
+        "source": "faq_generale.txt",
+        "full_path": "backend/documents/faq_generale.txt",
+        "file_type": ".txt"
+      },
+      {
+        "full_path": "backend/documents/faq_generale.txt",
+        "source": "faq_generale.txt",
+        "file_type": ".txt"
+      },
+      {
+        "source": "faq_generale.txt",
+        "full_path": "backend/documents/faq_generale.txt",
+        "file_type": ".txt"
+      }
+    ],
+    "created_at": "2025-12-09T11:23:42.969295",
+    "last_used": "2025-12-09T11:24:32.551190",
+    "hit_count": 1
+  },
+  "35175aec507e8eccf6153d40fd77787f": {
+    "original_query": "comment ouvrir compte",
+    "normalized_query": "comment ouvrir compte",
+    "response": "Présentez une carte d'identité ou passeport, un justificatif de domicile et deux photos d'identité. Déposez le montant minimum requis (5000 FCFA pour épargne, 25000 FCFA pour courant, 2000 FCFA pour compte jeune).",
+    "sources": [
+      {
+        "source": "faq_generale.txt",
+        "full_path": "backend/documents/faq_generale.txt",
+        "file_type": ".txt"
+      },
+      {
+        "full_path": "backend/documents/faq_generale.txt",
+        "file_type": ".txt",
+        "source": "faq_generale.txt"
+      },
+      {
+        "full_path": "backend/documents/faq_generale.txt",
+        "file_type": ".txt",
+        "source": "faq_generale.txt"
+      }
+    ],
+    "created_at": "2025-12-09T11:23:58.447691",
+    "last_used": "2025-12-09T11:24:22.807716",
+    "hit_count": 1
+  },
+  "542bc5f0419971448f8ec82b3e52b26a": {
+    "original_query": "bonne soir",
+    "normalized_query": "bonne soir",
+    "response": "Nous sommes désolés, nous ne pouvons vous répondre pendant la nuit. Vous pouvez contacter notre service client via WhatsApp ou notre site web durant nos heures d'ouverture.",
+    "sources": [
+      {
+        "file_type": ".txt",
+        "full_path": "backend/documents/faq_generale.txt",
+        "source": "faq_generale.txt"
+      },
+      {
+        "full_path": "backend/documents/services_mobile.txt",
+        "file_type": ".txt",
+        "source": "services_mobile.txt"
+      },
+      {
+        "full_path": "backend/documents/ouverture_compte.txt",
+        "source": "ouverture_compte.txt",
+        "file_type": ".txt"
+      }
+    ],
+    "created_at": "2025-12-09T11:25:20.144214",
+    "last_used": "2025-12-09T11:25:20.144222",
+    "hit_count": 0
+  },
+  "f3f7a4fa53abb0de4332fc81c2ed8da3": {
+    "original_query": "comment ouvrir un compte",
+    "normalized_query": "comment ouvrir un compte",
+    "response": "Pour ouvrir un compte bancaire, vous devez présenter une pièce d'identité valide, un justificatif de domicile et déposer le montant minimum requis (5000 FCFA pour épargne, 25000 FCFA pour courant, 2000 FCFA pour compte jeune). Avec ce document, vous pouvez remplir la demande de compte et suivre les étapes supplémentaires mentionnées dans le document 3 (si vous possédez déjà un compte actif depuis au moins 3 mois).",
+    "sources": [
+      {
+        "file_type": ".txt",
+        "source": "faq_generale.txt",
+        "full_path": "backend/documents/faq_generale.txt"
+      },
+      {
+        "file_type": ".txt",
+        "source": "faq_generale.txt",
+        "full_path": "backend/documents/faq_generale.txt"
+      },
+      {
+        "source": "cartes_bancaires.txt",
+        "file_type": ".txt",
+        "full_path": "backend/documents/cartes_bancaires.txt"
+      }
+    ],
+    "created_at": "2025-12-09T11:32:10.769888",
+    "last_used": "2025-12-09T13:00:41.152399",
+    "hit_count": 1
+  },
+  "980547c5fda6b2a0427c4c8ac5961f01": {
+    "original_query": "comment ouvrir un compet",
+    "normalized_query": "comment ouvrir un compet",
+    "response": "Un compte bancaire, c'est-à-dire un compte épargne, courant ou jeune, peut être ouvert en présentant une carte d'identité ou passeport valide, deux photos d'identité et un justificatif de domicile récent (facture ou attestation de résidence). Si vous ne pouvez fournir un justificatif de domicile, vous pouvez obtenir une attestation de résidence auprès de vos autorités locales.",
+    "sources": [
+      {
+        "full_path": "backend/documents/faq_generale.txt",
+        "file_type": ".txt",
+        "source": "faq_generale.txt"
+      },
+      {
+        "full_path": "backend/documents/faq_generale.txt",
+        "file_type": ".txt",
+        "source": "faq_generale.txt"
+      },
+      {
+        "file_type": ".txt",
+        "source": "faq_generale.txt",
+        "full_path": "backend/documents/faq_generale.txt"
+      }
+    ],
+    "created_at": "2025-12-09T11:33:20.944181",
+    "last_used": "2025-12-09T11:33:20.944190",
+    "hit_count": 0
+  }
+}
